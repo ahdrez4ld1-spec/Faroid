@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panduan & Kalkulator Warisan Islam (Ilmu Faraid)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero-section">
+        <div class="container">
+            <h1><i class="fas fa-balance-scale"></i> Panduan & Kalkulator Warisan Islam</h1>
+            <p class="lead">Menegakkan Keadilan, Menghindari Sengketa, Melindungi Hak Ahli Waris</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Tujuan Ilmu Faraid -->
+        <section id="tujuan" class="mb-5">
+            <h2 class="section-title">Tujuan Ilmu Faraid</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <i class="fas fa-gavel fa-3x mb-3"></i>
+                            <h5 class="card-title">Menegakkan Keadilan</h5>
+                            <p class="card-text">Membagikan harta sesuai ketentuan yang telah ditetapkan oleh Allah SWT, memastikan setiap orang mendapatkan haknya secara adil.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <i class="fas fa-handshake fa-3x mb-3"></i>
+                            <h5 class="card-title">Menghindari Sengketa</h5>
+                            <p class="card-text">Dengan aturan yang jelas, potensi perselisihan dan konflik antar ahli waris dapat diminimalisir, menjaga keharmonisan keluarga.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 text-center">
+                        <div class="card-body">
+                            <i class="fas fa-shield-alt fa-3x mb-3"></i>
+                            <h5 class="card-title">Melindungi Hak</h5>
+                            <p class="card-text">Memberikan jaminan perlindungan terhadap hak-hak ahli waris, terutama kelompok yang rentan seperti perempuan dan anak-anak yatim.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kalkulator Warisan -->
+        <section id="kalkulator" class="mb-5 p-4 bg-white rounded shadow-sm">
+            <h2 class="section-title">Kalkulator Warisan Faraid</h2>
+            <p class="mb-4">Masukkan total harta dan jumlah ahli waris yang ditinggalkan untuk menghitung pembagian secara otomatis.</p>
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="mb-3">
+                        <label for="totalHarta" class="form-label">Total Harta (Rp)</label>
+                        <input type="number" class="form-control" id="totalHarta" placeholder="Contoh: 1000000000">
+                    </div>
+                </div>
+            </div>
+
+            <h4 class="mt-4 mb-3">Masukkan Jumlah Ahli Waris:</h4>
+            <div class="row">
+                <div class="col-md-6 col-lg-4">
+                    <div class="form-check">
+                        <input class="form-check-input heir-checkbox" type="checkbox" value="suami" id="suami">
+                        <label class="form-check-label" for="suami">Suami</label>
+                    </div>
+                    <div class="mb-3">
+                        <label for="istri" class="form-label">Istri</label>
+                        <input type="number" class="form-control heir-number" id="istri" min="0" placeholder="Jumlah">
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input heir-checkbox" type="checkbox" value="ayah" id="ayah">
+                        <label class="form-check-label" for="ayah">Ayah</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input heir-checkbox" type="checkbox" value="ibu" id="ibu">
+                        <label class="form-check-label" for="ibu">Ibu</label>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="mb-3">
+                        <label for="anak_lk" class="form-label">Anak Laki-laki</label>
+                        <input type="number" class="form-control heir-number" id="anak_lk" min="0" placeholder="Jumlah">
+                    </div>
+                    <div class="mb-3">
+                        <label for="anak_pr" class="form-label">Anak Perempuan</label>
+                        <input type="number" class="form-control heir-number" id="anak_pr" min="0" placeholder="Jumlah">
+                    </div>
+                    <div class="mb-3">
+                        <label for="cucu_lk" class="form-label">Cucu Laki-laki (dari anak lk)</label>
+                        <input type="number" class="form-control heir-number" id="cucu_lk" min="0" placeholder="Jumlah">
+                    </div>
+                    <div class="mb-3">
+                        <label for="cucu_pr" class="form-label">Cucu Perempuan (dari anak lk)</label>
+                        <input type="number" class="form-control heir-number" id="cucu_pr" min="0" placeholder="Jumlah">
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="form-check">
+                        <input class="form-check-input heir-checkbox" type="checkbox" value="kakek" id="kakek">
+                        <label class="form-check-label" for="kakek">Kakek</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input heir-checkbox" type="checkbox" value="nenek" id="nenek">
+                        <label class="form-check-label" for="nenek">Nenek</label>
+                    </div>
+                    <div class="mb-3">
+                        <label for="saudara_lk_kandung" class="form-label">Saudara Lk Kandung</label>
+                        <input type="number" class="form-control heir-number" id="saudara_lk_kandung" min="0" placeholder="Jumlah">
+                    </div>
+                    <div class="mb-3">
+                        <label for="saudara_pr_kandung" class="form-label">Saudari Pr Kandung</label>
+                        <input type="number" class="form-control heir-number" id="saudara_pr_kandung" min="0" placeholder="Jumlah">
+                    </div>
+                </div>
+            </div>
+            
+            <button class="btn btn-calculate mt-4" onclick="calculateInheritance()">
+                <i class="fas fa-calculator"></i> Hitung Pembagian
+            </button>
+
+            <div id="calculation-results" class="mt-4 p-3 bg-light rounded">
+                <h4 class="mb-3">Hasil Perhitungan:</h4>
+                <div id="results-container"></div>
+                <div id="notes-container" class="mt-3 p-2 bg-warning text-dark rounded"></div>
+            </div>
+        </section>
+
+        <!-- Panduan Lengkap Ahli Waris -->
+        <section id="panduan" class="mb-5">
+            <h2 class="section-title">Panduan Lengkap Ahli Waris</h2>
+            <div class="accordion" id="heirsAccordion">
+                <!-- Ashabul Furud -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#ashabulFurud" aria-expanded="true" aria-controls="ashabulFurud">
+                            <strong>Ashabul Furud (Penerima Bagian Tetap)</strong>
+                        </button>
+                    </h2>
+                    <div id="ashabulFurud" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#heirsAccordion">
+                        <div class="accordion-body">
+                            <p>Ashabul Furud adalah ahli waris yang sudah memiliki bagian atau porsi yang pasti ditentukan oleh syariat.</p>
+                            <ul>
+                                <li><strong>1/2 (Setengah):</strong> Suami (jika tidak ada anak/cucu), Anak perempuan tunggal (jika tidak ada saudara laki-laki), Saudari perempuan tunggal (jika tidak ada ayah/anak/saudara laki-laki).</li>
+                                <li><strong>1/4 (Seperempat):</strong> Suami (jika ada anak/cucu), Istri (jika tidak ada anak/cucu).</li>
+                                <li><strong>1/8 (Seperdelapan):</strong> Istri (jika ada anak/cucu).</li>
+                                <li><strong>1/3 (Sepertiga):</strong> Ibu (dalam kondisi tertentu, tidak ada anak dan dua saudara atau lebih), Dua saudara seibu atau lebih (jika tidak ada ayah/anak/saudara kandung).</li>
+                                <li><strong>2/3 (Dua Pertiga):</strong> Dua anak perempuan atau lebih (jika tidak ada anak laki-laki), Dua saudari perempuan kandung/sebapak atau lebih (jika tidak ada ahli waris yang lebih dekat).</li>
+                                <li><strong>1/6 (Enam):</strong> Ayah (jika ada anak), Ibu (jika ada anak atau dua saudara atau lebih), Nenek (jika tidak ada ibu), Saudara seibu (jika sendirian), Kakek (jika ada anak laki-laki).</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- Ashabah -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ashabah" aria-expanded="false" aria-controls="ashabah">
+                            <strong>Ashabah (Penerima Sisa Harta)</strong>
+                        </button>
+                    </h2>
+                    <div id="ashabah" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#heirsAccordion">
+                        <div class="accordion-body">
+                            <p>Ashabah adalah ahli waris yang tidak memiliki bagian tetap dan menerima sisa harta setelah Ashabul Furud mendapat bagian mereka. Jika tidak ada Ashabul Furud, mereka mendapat seluruh harta.</p>
+                            <ul>
+                                <li><strong>Ashabah bi Nafsihi:</strong> Ahli waris laki-laki yang mewarisi karena dirinya sendiri. Contoh: Anak laki-laki, Ayah (jika tidak ada anak), Kakek, Saudara laki-laki kandung, Paman, dll.</li>
+                                <li><strong>Ashabah bi Ghayrihi:</strong> Ahli waris perempuan yang menjadi Ashabah karena didampingi saudara laki-lakinya. Contoh: Anak perempuan bersama anak laki-laki (dibagi 2:1).</li>
+                                <li><strong>Ashabah ma'a Ghayrihi:</strong> Ahli waris perempuan yang ikut menjadi Ashabah bersama perempuan lain yang sudah menjadi Ashabah bi Ghayrihi. Contoh: Saudari perempuan seibu bersama saudara kandung.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- Kasus Khusus -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#kasusKhusus" aria-expanded="false" aria-controls="kasusKhusus">
+                            <strong>Kasus Khusus: 'Aul dan Radd</strong>
+                        </button>
+                    </h2>
+                    <div id="kasusKhusus" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#heirsAccordion">
+                        <div class="accordion-body">
+                            <ul>
+                                <li><strong>'Aul (عَوْل):</strong> Terjadi ketika total bagian Ashabul Furud melebihi total harta (misalnya, totalnya 1 1/8). Semua bagian para Ashabul Furud akan dikurangi secara proporsional agar totalnya menjadi 1.</li>
+                                <li><strong>Radd (رَدّ):</strong> Jika total bagian Ashabul Furud kurang dari 1, dan tidak ada ahli waris Ashabah, sisa hartanya akan dibagikan kembali kepada para Ashabul Furud tersebut sesuai porsi masing-masing.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Penutup -->
+        <section id="penutup" class="mb-5 p-4 bg-white rounded shadow-sm text-center">
+            <h2 class="section-title mx-auto">Penutup</h2>
+            <p>Ilmu Faraid adalah bagian dari ilmu fardhu kifayah. Mari kita pelajari, ajarkan, dan amalkan ilmu ini untuk menegakkan keadilan dan menjaga hak-hak Allah serta hamba-Nya.</p>
+            <blockquote class="blockquote">
+                <p class="mb-0">"وَلَا تَتَمَنَّوْا مَا فَضَّلَ اللَّهُ بِهِ بَعْضَكُمْ عَلَىٰ بَعْضٍ"</p>
+                <footer class="blockquote">"Dan janganlah kamu iri terhadap karunia yang Allah berikan kepada sebagian kalian atas sebagian yang lain." <cite title="Source Title">(QS. An-Nisa’: 32)</cite></footer>
+            </blockquote>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <div class="container">
+            <p>&copy; 2024 Panduan Warisan Islam. Dibuat untuk tujuan edukasi.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
